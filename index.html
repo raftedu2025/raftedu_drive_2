@@ -1,0 +1,6292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>练习题</title>
+<style>
+body{background:#f5f7fa;padding:40px;font-family:"Microsoft Yahei",sans-serif;}
+.quiz-box{max-width:600px;margin:20px auto;background:#fff;padding:20px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1);}
+.question{font-size:18px;margin-bottom:15px;line-height:1.6;}
+.quiz-image-inline{height:1.6em;vertical-align:middle;margin-right:8px;}
+.options{display:flex;flex-direction:column;gap:10px;}
+.option-btn{padding:10px;border:1px solid #ddd;border-radius:6px;cursor:pointer;}
+.correct{background:#e8f9e8;border-color:#67c23a;}
+.wrong{background:#fdecec;border-color:#f56c6c;}
+.result{margin-top:10px;padding:10px;border-radius:6px;display:none;}
+.result-correct{background:#e8f9e8;color:#67c23a;}
+.result-wrong{background:#fdecec;color:#f56c6c;}
+</style>
+</head>
+<body>
+
+<div id="quiz-container">
+
+<!-- Q1 (original preserved) -->
+<div class="quiz-box">
+<div class="question">
+1.
+<img src="yield.jpg" class="quiz-image-inline">
+这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">如果有紧急车辆靠近要慢下来</button>
+<button class="option-btn" data-answer="correct">慢下来，有需要的时候准备停下</button>
+<button class="option-btn" data-answer="wrong">穿过交叉路口要观察两边</button>
+<button class="option-btn" data-answer="wrong">在交叉路口完全停下</button>
+</div>
+<div class="result"></div>
+</div>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+2.
+<img src="不能掉头.jpeg" class="quiz-image-inline">
+这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">不能左转</button>
+<button class="option-btn" data-answer="wrong">不能停下</button>
+<button class="option-btn" data-answer="correct">不能掉头</button>
+<button class="option-btn" data-answer="wrong">前方绕道而行</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+3.
+<img src="3.png" class="quiz-image-inline">
+这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">从右边合并车道</button>
+<button class="option-btn" data-answer="wrong">前方有连续弯路</button>
+<button class="option-btn" data-answer="correct">右车道结束，留在左边</button>
+<button class="option-btn" data-answer="wrong">前方有分流公路</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+4.
+<img src="4.png" class="quiz-image-inline">
+这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">前方有分流公路</button>
+<button class="option-btn" data-answer="wrong">前方有单行道</button>
+<button class="option-btn" data-answer="wrong">前方有四车道公路</button>
+<button class="option-btn" data-answer="correct">分流车道结束</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+5.
+<img src="5.png" class="quiz-image-inline">
+这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">保持你现在的速度</button>
+<button class="option-btn" data-answer="wrong">你必须在前方停下</button>
+<button class="option-btn" data-answer="wrong">超速是不允许的</button>
+<button class="option-btn" data-answer="correct">前方有交通信号灯</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+6.
+<img src="6.png" class="quiz-image-inline">
+这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">允许在18,000磅以下的卡车行驶</button>
+<button class="option-btn" data-answer="correct">前方有斜坡</button>
+<button class="option-btn" data-answer="wrong">卡车在前方停下</button>
+<button class="option-btn" data-answer="wrong">不允许卡车通过</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+7.
+<img src="7.png" class="quiz-image-inline">
+这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">满的停车场的入口</button>
+<button class="option-btn" data-answer="wrong">道路施工区域的入口</button>
+<button class="option-btn" data-answer="wrong">死胡同的入口</button>
+<button class="option-btn" data-answer="correct">单行道和高速公路匝道错误入口</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+8.
+<img src="8.png" class="quiz-image-inline">
+这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">前方公路改变至右侧</button>
+<button class="option-btn" data-answer="wrong">前方有徒步线路至右侧</button>
+<button class="option-btn" data-answer="wrong">前方酒店在右侧</button>
+<button class="option-btn" data-answer="correct">前方医院在右侧</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+9.
+<img src="9.png" class="quiz-image-inline">
+这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">所有车流左转</button>
+<button class="option-btn" data-answer="correct">不能左转</button>
+<button class="option-btn" data-answer="wrong">不能掉头</button>
+<button class="option-btn" data-answer="wrong">卡车路线至左侧</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+10.
+<img src="10.png" class="quiz-image-inline">
+这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">单行道</button>
+<button class="option-btn" data-answer="wrong">前方有交叉路口</button>
+<button class="option-btn" data-answer="correct">从右侧并道</button>
+<button class="option-btn" data-answer="wrong">前方有公路弯道</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+11.
+<img src="11.png" class="quiz-image-inline">
+这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">如果你开车不要喝酒</button>
+<button class="option-btn" data-answer="correct">湿地会打滑</button>
+<button class="option-btn" data-answer="wrong">前方马路弯曲</button>
+<button class="option-btn" data-answer="wrong">你正在靠近斜坡</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+12.
+<img src="12.png" class="quiz-image-inline">
+这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">分流公路结束</button>
+<button class="option-btn" data-answer="wrong">前方是单行道</button>
+<button class="option-btn" data-answer="wrong">前方是双向道</button>
+<button class="option-btn" data-answer="correct">保持在右</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+13.
+<img src="13.png" class="quiz-image-inline">
+这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">只有行人使用</button>
+<button class="option-btn" data-answer="wrong">前方有交叉路口</button>
+<button class="option-btn" data-answer="wrong">前方有徒步线路</button>
+<button class="option-btn" data-answer="correct">前方有学校交叉路</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+14.
+<img src="14.png" class="quiz-image-inline">
+这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">前方是四车道交通</button>
+<button class="option-btn" data-answer="wrong">前方是分流公路</button>
+<button class="option-btn" data-answer="correct">前方是双向道</button>
+<button class="option-btn" data-answer="wrong">前方是交叉路口</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+15.
+<img src="15.png" class="quiz-image-inline">
+这个标志是警示你，当你接近？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">交叉路口</button>
+<button class="option-btn" data-answer="wrong">人行道</button>
+<button class="option-btn" data-answer="correct">铁路交叉口</button>
+<button class="option-btn" data-answer="wrong">爆破区</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+16.
+<img src="16.png" class="quiz-image-inline">
+这个标志的意思是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">只有当车辆接近你的时候，慢下来准备停住</button>
+<button class="option-btn" data-answer="correct">完全停住，在安全的时候再往前行驶</button>
+<button class="option-btn" data-answer="wrong">小心穿过交叉路口，不用总是停下来</button>
+<button class="option-btn" data-answer="wrong">仅限为交叉路口的交通停车</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+17.
+你可以越过双黄线，
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">通过缓慢移动的卡车</button>
+<button class="option-btn" data-answer="correct">进入私人车道</button>
+<button class="option-btn" data-answer="wrong">在交通允许的情况下，通过车辆</button>
+<button class="option-btn" data-answer="wrong">在任何情况下</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+18.
+
+交叉路口有停车标志和人行横道，但没有停车线，你必须停在
+</div>
+<div class="options">
+<button class="option-btn" data-answer="correct">人行横道前</button>
+<button class="option-btn" data-answer="wrong">交叉路口前50 英尺</button>
+<button class="option-btn" data-answer="wrong">你认为的停车线位置</button>
+<button class="option-btn" data-answer="wrong">你的前轮在人行横道上</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+19.
+
+你可以在高速公路上穿过单条实心白线，
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">在任何时候</button>
+<button class="option-btn" data-answer="correct">如果交通情况允许</button>
+<button class="option-btn" data-answer="wrong">仅限进出私人车道时</button>
+<button class="option-btn" data-answer="wrong">仅限做U型转弯（掉头）的时候</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+20.
+
+当道路上标有一条黄色实线和一条黄色虚线时，____你可以通过
+
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">仅在紧急情况下</button>
+<button class="option-btn" data-answer="wrong">如果在高速公路上</button>
+<button class="option-btn" data-answer="correct">如果交通畅通无阻</button>
+<button class="option-btn" data-answer="wrong">仅在交叉路口</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+21.
+
+指示前方危险的的警示标志是什么颜色（如道路或狭窄桥梁中的弯道）
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">白色背景上的黑色字或符号</button>
+<button class="option-btn" data-answer="correct">黄色背景上的黑色字或符号</button>
+<button class="option-btn" data-answer="wrong">蓝色背景上的白色字或符号</button>
+<button class="option-btn" data-answer="wrong">绿色背景上的白色字或符号</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+22.
+
+在交叉路口的红白三角形标志是什么意思
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">穿过交叉路口的时候看两边</button>
+<button class="option-btn" data-answer="wrong">在交叉路口完全停下</button>
+<button class="option-btn" data-answer="wrong">如果有紧急车辆靠近，慢下来</button>
+<button class="option-btn" data-answer="correct">在有需要的时候慢下来，准备停下</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+23.
+
+在有红灯闪烁的交叉路口，你应该
+</div>
+<div class="options">
+<button class="option-btn" data-answer="correct">完全停下，在安全的情况下再走</button>
+<button class="option-btn" data-answer="wrong">仅在车辆接近交叉路口时停下</button>
+<button class="option-btn" data-answer="wrong">仅在车辆已经在交叉路口是停下</button>
+<button class="option-btn" data-answer="wrong">慢下来，在有必要的时候停下来</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+24.
+
+高速公路右边的白色实线向左倾斜，这表示
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">前方有交叉路口</button>
+<button class="option-btn" data-answer="wrong">你正在接近一个施工区域</button>
+<button class="option-btn" data-answer="wrong">你将被要求在前方左转</button>
+<button class="option-btn" data-answer="correct">道路将变窄</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+25.
+
+下列哪一项必须服从，超过其他三项
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">稳定的红灯</button>
+<button class="option-btn" data-answer="correct">警察</button>
+<button class="option-btn" data-answer="wrong">停车标志</button>
+<button class="option-btn" data-answer="wrong">闪烁的红灯</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+26.
+
+当接近到交叉路口时，交通信号灯从绿变黄，你最好的行动是
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">加速赶在红灯前</button>
+<button class="option-btn" data-answer="wrong">急刹车停车</button>
+<button class="option-btn" data-answer="wrong">准备停车在交叉路口的中心</button>
+<button class="option-btn" data-answer="correct">准备停车在在十字路口前</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+27.
+
+下列哪一项用于一些高速公路，来引导司机进入适当的车道转弯
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">闪烁的红灯</button>
+<button class="option-btn" data-answer="wrong">闪烁的黄灯</button>
+<button class="option-btn" data-answer="wrong">路边的白线</button>
+<button class="option-btn" data-answer="correct">道路中的白色箭头</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+28.
+
+告诉你高速公路的下一个出口距离的标志是什么颜色的
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">黄色，黑字</button>
+<button class="option-btn" data-answer="wrong">黑色，白字</button>
+<button class="option-btn" data-answer="wrong">红色，白字</button>
+<button class="option-btn" data-answer="correct">绿色，白字</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+29.
+
+闪烁的黄灯是什么意思
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">合并车道</button>
+<button class="option-btn" data-answer="correct">小心谨慎</button>
+<button class="option-btn" data-answer="wrong">行人通过</button>
+<button class="option-btn" data-answer="wrong">完全停车</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+30.
+
+你可能不能越过单条白色（或黄色）虚线，当你：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="correct">影响交通</button>
+<button class="option-btn" data-answer="wrong">左转进入私家车道</button>
+<button class="option-btn" data-answer="wrong">前方车辆是残疾人的</button>
+<button class="option-btn" data-answer="wrong">在单行道上通过右边</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+31.
+
+当交通信号灯同时有绿色箭头和红灯时，表示
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">你只能直行</button>
+<button class="option-btn" data-answer="correct">你只能往绿色箭头方向行驶</button>
+<button class="option-btn" data-answer="wrong">你必须等绿灯</button>
+<button class="option-btn" data-answer="wrong">向任何方向行驶的车辆必须停下</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+32.
+
+菱形标志是
+</div>
+<div class="options">
+<button class="option-btn" data-answer="correct">道路危险标志</button>
+<button class="option-btn" data-answer="wrong">州际路线标志</button>
+<button class="option-btn" data-answer="wrong">学校通行标志</button>
+<button class="option-btn" data-answer="wrong">限速标志</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+33.
+
+当你从双向道左转进入单行道，完成转弯后，你的车应该
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">在街道右侧道</button>
+<button class="option-btn" data-answer="wrong">在街道中间</button>
+<button class="option-btn" data-answer="correct">在街道左侧道</button>
+<button class="option-btn" data-answer="wrong">交通流量少的道</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+34.
+
+你有路权，当你：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">进入环形交叉路口</button>
+<button class="option-btn" data-answer="wrong">从私人车道退出</button>
+<button class="option-btn" data-answer="wrong">从停车位离开</button>
+<button class="option-btn" data-answer="correct">已经在环形交叉路口</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+35.
+
+你必须向靠近的车辆让出路权，当你
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">已经在环形交叉路口</button>
+<button class="option-btn" data-answer="wrong">已经在十字路口</button>
+<button class="option-btn" data-answer="wrong">直行</button>
+<button class="option-btn" data-answer="correct">左转</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+36.
+
+当你要右转至，你的车必须：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">接近街道中间</button>
+<button class="option-btn" data-answer="wrong">靠近街道左侧</button>
+<button class="option-btn" data-answer="correct">靠近街道右侧</button>
+<button class="option-btn" data-answer="wrong">当你开始转弯时，通过交叉路口中心</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+37.
+<img src="37.png" class="quiz-image-inline">
+驾驶员的左手和手臂往上伸，这个手势是指驾驶员准备
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">左转</button>
+<button class="option-btn" data-answer="correct">右转</button>
+<button class="option-btn" data-answer="wrong">停下</button>
+<button class="option-btn" data-answer="wrong">直行</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+38.
+
+你想在交叉路口左转。信号灯是绿的，但是迎面来的交通很拥挤。你应该：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">使用下一个交叉路口</button>
+<button class="option-btn" data-answer="wrong">在人行道等交通通畅</button>
+<button class="option-btn" data-answer="correct">在交叉路口中心等交通通畅</button>
+<button class="option-btn" data-answer="wrong">因为有灯，可以行使路权</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+39.
+
+你在交叉路口等待完成左转，你应该:
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">打指示灯并保持车轮转左</button>
+<button class="option-btn" data-answer="correct">打指示灯并保持车轮直</button>
+<button class="option-btn" data-answer="wrong">闪车头灯，驾驶员会让你通过</button>
+<button class="option-btn" data-answer="wrong">如果边上的车挡住你了，绕开它</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+40.
+<img src="40.png" class="quiz-image-inline">
+驾驶员得到左手臂和手向下伸。这个手势是指驾驶员准备：
+
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">左转</button>
+<button class="option-btn" data-answer="wrong">右转</button>
+<button class="option-btn" data-answer="correct">停下</button>
+<button class="option-btn" data-answer="wrong">启动</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+41.
+
+你进入被其他车流堵住的交叉路口，你应该
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">慢慢行驶直到交通往前进</button>
+<button class="option-btn" data-answer="wrong">和其他的车辆尽可能的贴近</button>
+<button class="option-btn" data-answer="correct">待在交叉路口直到你可以通过</button>
+<button class="option-btn" data-answer="wrong">鸣笛让其他车辆让开</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+42.
+
+当两辆车从不同高速公路同时驶进一个交叉路口，哪一辆车必须让出路权，
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">任何一辆</button>
+<button class="option-btn" data-answer="correct">左侧的车辆</button>
+<button class="option-btn" data-answer="wrong">右侧的车辆</button>
+<button class="option-btn" data-answer="wrong">两者都不用</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+43.
+
+你在行驶时听到有警报声。你不能立即看到紧急车辆。你：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">保持行驶直到你看到车辆</button>
+<button class="option-btn" data-answer="correct">靠边停车，并查看是否在你的行驶道路前后</button>
+<button class="option-btn" data-answer="wrong">减速但是不要停，直到你看到它</button>
+<button class="option-btn" data-answer="wrong">加速并在下一个交叉路口转弯</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+44.
+
+你必须为了____靠边并停车。
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">显示蓝色，绿色，琥珀色灯的车辆</button>
+<button class="option-btn" data-answer="correct">应对紧急状况的授权的紧急车辆</button>
+<button class="option-btn" data-answer="wrong">在高速公路任何地方，危险车辆泊车，停车，逗留</button>
+<button class="option-btn" data-answer="wrong">停靠着的校车</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+45.
+
+当你看停着的紧急车辆，在高速公路亮起了紧急或是警示灯，你应该
+</div>
+<div class="options">
+<button class="option-btn" data-answer="correct">尽可能安全地驶离距离紧急车辆最近的车道</button>
+<button class="option-btn" data-answer="wrong">掉头避开车辆</button>
+<button class="option-btn" data-answer="wrong">如果可以，保持速度和所在车道</button>
+<button class="option-btn" data-answer="wrong">停在车辆后面并打开警示灯</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+46.
+
+当你从私家小路进入大马路是，你应该怎么做
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">按喇叭提醒车辆，你要进入马路了</button>
+<button class="option-btn" data-answer="wrong">将部分车身停在马路上提醒其他司机</button>
+<button class="option-btn" data-answer="wrong">快速开出，驶入交通</button>
+<button class="option-btn" data-answer="correct">给行人和马路交通让出路权</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+47.
+
+要求每一位驾驶员小心避免和授权的紧急车辆发生碰撞的法律称为
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">布莱恩那条例（Brianna‘s LAW）</button>
+<button class="option-btn" data-answer="wrong">绿灯法案(The Green Light Law)</button>
+<button class="option-btn" data-answer="correct">超越条例（Move Over Law）</button>
+<button class="option-btn" data-answer="wrong">路权（Right of Way）</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+48.
+
+你要在下一个交叉路口右转。你应该使用转向灯，在
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">转弯前至少50英尺</button>
+<button class="option-btn" data-answer="wrong">到达交叉路口时</button>
+<button class="option-btn" data-answer="correct">转弯前至少100英尺</button>
+<button class="option-btn" data-answer="wrong">当你看到后面有车时</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+49.
+
+一般来说，通过同方向的车辆，你应该从：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">右边</button>
+<button class="option-btn" data-answer="correct">左边</button>
+<button class="option-btn" data-answer="wrong">只有在其他司机表示安全</button>
+<button class="option-btn" data-answer="wrong">任何时候你有机会</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+50.
+
+当校车停着并且红灯在闪烁时什么意思？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">如果没有孩子在路上你可以通过</button>
+<button class="option-btn" data-answer="correct">当红灯在闪时你不能通过</button>
+<button class="option-btn" data-answer="wrong">如果你面对校车，可以通过</button>
+<button class="option-btn" data-answer="wrong">如果是在分流高速公路的另一边，可以通过</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+51.
+
+下列哪种情况的被禁止通过的
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">前方车辆正在左转</button>
+<button class="option-btn" data-answer="wrong">你在有两条车道的单行道上</button>
+<button class="option-btn" data-answer="correct">前方为了让人行道上的行人而停下的车</button>
+<button class="option-btn" data-answer="wrong">前方为了做平行停车的车</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+52.
+
+当你想要超车通过其他车辆时，你应该
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">等其他驾驶员的指示</button>
+<button class="option-btn" data-answer="wrong">快速便道可以让其他驾驶员看到你</button>
+<button class="option-btn" data-answer="correct">打指示灯并在安全的情况下通过</button>
+<button class="option-btn" data-answer="wrong">在后面保持近距离，可以用更少的时间通过</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+53.
+
+当你后面的车开始超过你。你应该:
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">保持速度，交通可以运行通畅</button>
+<button class="option-btn" data-answer="wrong">向右边靠并且停下，可以让他通过</button>
+<button class="option-btn" data-answer="correct">渐渐慢下来并呆在自己车道</button>
+<button class="option-btn" data-answer="wrong">按喇叭允许他通过</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+54.
+
+当你可以从右边驶过其他车辆，如果他正在等待：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">右转</button>
+<button class="option-btn" data-answer="correct">左转</button>
+<button class="option-btn" data-answer="wrong">沿街停车</button>
+<button class="option-btn" data-answer="wrong">转入右边的私人车道</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+55.
+
+在你驶过车辆后应该回到正确的车道，当你：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="correct">在镜子中看的到其他车辆的前保险杠</button>
+<button class="option-btn" data-answer="wrong">打开转向指示灯</button>
+<button class="option-btn" data-answer="wrong">打开车头灯</button>
+<button class="option-btn" data-answer="wrong">看到其他车头灯出现</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+56.
+
+你正驾驶在一條三条道的高速公路上，一辆车开始从你的右边驶过你。这位驾驶员的操作是：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">错的，因为“从左边超车“是不变的规定</button>
+<button class="option-btn" data-answer="wrong">错的，因为他在你的盲点里超车</button>
+<button class="option-btn" data-answer="wrong">可以的，如果是在一条有限制权限的高速公路上</button>
+<button class="option-btn" data-answer="correct">可以的，如果没有标志强制只能从右边超过</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+57.
+
+在停车场预留给残障人士的位置，非残障驾驶员：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">可以在紧急情况泊车</button>
+<button class="option-btn" data-answer="wrong">不能泊车，但是紧急情况可以停一下</button>
+<button class="option-btn" data-answer="wrong">不能泊车或是停车，但是紧急情况可以停留</button>
+<button class="option-btn" data-answer="correct">不能泊车，停车或是停留</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+58.
+
+如果你在街沿平行泊车，你可以从车流那边下车：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">在白天，当其他驾驶员可以看见你</button>
+<button class="option-btn" data-answer="wrong">当最近的交叉路口的交通信号灯转红灯的时候</button>
+<button class="option-btn" data-answer="correct">当你不影响来往车辆的时候</button>
+<button class="option-btn" data-answer="wrong">如果你先用了四向闪灯</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+59.
+
+“NO STOPPING“的标志意思是，除非警察让你做，你可以停下只能是：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">足够长来卸包裹</button>
+<button class="option-btn" data-answer="correct">防止交通冲突</button>
+<button class="option-btn" data-answer="wrong">接送乘客</button>
+<button class="option-btn" data-answer="wrong">少于5分钟</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+60.
+
+“NO STANDING“的标志所在位置的意思是
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">你绝对不可以把车停着</button>
+<button class="option-btn" data-answer="wrong">你可以在这里泊车如果驾驶员在车里</button>
+<button class="option-btn" data-answer="correct">你可以暂时停一下接送乘客</button>
+<button class="option-btn" data-answer="wrong">你可以停一下上货或者卸货</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+61.
+
+“NO PARKING“的标志所在位置的意思是
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">你绝对不可以把车停着</button>
+<button class="option-btn" data-answer="correct">你可以暂时上下乘客</button>
+<button class="option-btn" data-answer="wrong">你可以在这里泊车如果驾驶员在车里</button>
+<button class="option-btn" data-answer="wrong">你可以离开你的车，少于5mins</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+62.
+
+假设街道是平的，在完成兩辆车之间的平行泊车后你应该做什么？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">让你的前轮转向街沿</button>
+<button class="option-btn" data-answer="wrong">确保你的车几乎碰到后面的车</button>
+<button class="option-btn" data-answer="wrong">尽可能在空间中向前移动</button>
+<button class="option-btn" data-answer="correct">打直你的前轮并在车辆之间留有距离</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+63.
+
+如果车辆显示是残障人士的车牌， 驾驶员可以泊车在残障人士预留车位
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">无论谁在车上</button>
+<button class="option-btn" data-answer="wrong">只有驾驶员是残障人士</button>
+<button class="option-btn" data-answer="correct">搭载在行车证上有名字的残障人员</button>
+<button class="option-btn" data-answer="wrong">如果驾驶员的直系亲属是残障人员</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+64.
+
+你绝对不能泊车在：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">单行道</button>
+<button class="option-btn" data-answer="wrong">建筑楼入口</button>
+<button class="option-btn" data-answer="correct">人行道</button>
+<button class="option-btn" data-answer="wrong">消防栓50英尺内</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+65.
+
+在你离开平行街沿的停车位前，你应该
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">按喇叭</button>
+<button class="option-btn" data-answer="wrong">打开四向闪光灯</button>
+<button class="option-btn" data-answer="correct">转头观察交通车流</button>
+<button class="option-btn" data-answer="wrong">用车内后视镜观察交通车流</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+66.
+
+驾驶车辆的安全速度
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">是公示的限速</button>
+<button class="option-btn" data-answer="wrong">低于公示的限速</button>
+<button class="option-btn" data-answer="correct">基于天气和路况</button>
+<button class="option-btn" data-answer="wrong">基于驾驶员的驾驶技术</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+67.
+
+在愤怒状态下驾驶会:
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">影响你的推断和决策的能力</button>
+<button class="option-btn" data-answer="wrong">增加卷入交通意外的可能</button>
+<button class="option-btn" data-answer="wrong">导致吊销或是暂停驾照</button>
+<button class="option-btn" data-answer="correct">以上都是</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+68.
+
+安全带作为最有效的预防受伤的措施，当它使用在：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">驾驶的人</button>
+<button class="option-btn" data-answer="wrong">长途的乘客</button>
+<button class="option-btn" data-answer="wrong">在高速公路上行驶车辆内的所有乘员</button>
+<button class="option-btn" data-answer="correct">任何时候车内的乘客和驾驶员</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+69.
+
+长途路程中，你可以预防瞌睡
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">打开车上广播</button>
+<button class="option-btn" data-answer="wrong">慢下来，可以感觉好一点</button>
+<button class="option-btn" data-answer="correct">定时停下休息</button>
+<button class="option-btn" data-answer="wrong">在你驾驶时转动眼睛</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+70.
+
+下列哪个是路怒的正确描述？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">驾驶员没有任何办法防止路怒</button>
+<button class="option-btn" data-answer="wrong">你必须在你行驶道上保持你的位置</button>
+<button class="option-btn" data-answer="wrong">只有暴力的人会经历路怒</button>
+<button class="option-btn" data-answer="correct">你应该对暴躁的驾驶员保持礼貌</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+71.
+
+暴躁驾驶会变成路怒，面对暴躁的驾驶员你应该做什么？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">尽可能加速超过驾驶员</button>
+<button class="option-btn" data-answer="correct">准备让出路权</button>
+<button class="option-btn" data-answer="wrong">喝酒让自己冷静</button>
+<button class="option-btn" data-answer="wrong">和驾驶员眼神交流</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+72.
+
+最低限速标志是为了
+</div>
+<div class="options">
+<button class="option-btn" data-answer="correct">保持交通通畅</button>
+<button class="option-btn" data-answer="wrong">展示现在当地路况</button>
+<button class="option-btn" data-answer="wrong">测试未来交通信号灯的需要</button>
+<button class="option-btn" data-answer="wrong">保证行人安全</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+73.
+
+防御性驾驶准则之一是：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">驾驶是看前方</button>
+<button class="option-btn" data-answer="correct">保持警惕并且不停观察</button>
+<button class="option-btn" data-answer="wrong">期望其他的驾驶员会修正你的错误</button>
+<button class="option-btn" data-answer="wrong">有在最后一刻避开危险的自信</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+74.
+
+下列哪一项是形容施工区域标志的？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">白色长方形，黑色的字</button>
+<button class="option-btn" data-answer="correct">橘色菱形，黑色的字</button>
+<button class="option-btn" data-answer="wrong">绿色长方形，白色的字</button>
+<button class="option-btn" data-answer="wrong">黄色圆型，黑色的字</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+75.
+
+在没有公示的限速标志的纽约州的高速公路上，最快的合法驾驶的速度是：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">50MPH</button>
+<button class="option-btn" data-answer="correct">55MPH</button>
+<button class="option-btn" data-answer="wrong">60MPH</button>
+<button class="option-btn" data-answer="wrong">65MPH</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+76.
+
+标志上警示“前方道路关闭”可能是指前方有施工区域。你应该：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="correct">在安全的时候并入正确的车道</button>
+<button class="option-btn" data-answer="wrong">在并道前，驾驶到关闭车道尽头</button>
+<button class="option-btn" data-answer="wrong">明白这个标志可能是一个建议，继续在自己车道行驶</button>
+<button class="option-btn" data-answer="wrong">尽可能快的提速并道</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+77.
+
+哪一个是施工区域的正确描述?
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">他们都是固定的，因此很容易避开</button>
+<button class="option-btn" data-answer="wrong">只有在晚上很危险</button>
+<button class="option-btn" data-answer="wrong">工人在场，增加至三倍超速罚款。</button>
+<button class="option-btn" data-answer="correct">在施工区域追尾是最常见的事故</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+78.
+
+如果你拒绝化学药物测试（呼吸或是血液），你的驾照会有什么影响？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">没有证据证明你是酒驾</button>
+<button class="option-btn" data-answer="wrong">酒驾不会被抓捕</button>
+<button class="option-btn" data-answer="correct">驾照会被吊销</button>
+<button class="option-btn" data-answer="wrong">以上选项都不是</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+79.
+
+在纽约州，醉酒的BAC(血液酒精含量)证明是？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">0.05%</button>
+<button class="option-btn" data-answer="wrong">0.03%</button>
+<button class="option-btn" data-answer="wrong">0.10%</button>
+<button class="option-btn" data-answer="correct">0.08%</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+80.
+
+酒精和其他药物在血液中结合后有什么影响?
+</div>
+<div class="options">
+<button class="option-btn" data-answer="correct">增强两者的效果</button>
+<button class="option-btn" data-answer="wrong">对驾驶能力没有影响</button>
+<button class="option-btn" data-answer="wrong">降低药效</button>
+<button class="option-btn" data-answer="wrong">降低酒精的影响</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+81.
+
+下列哪一项不会在喝酒后发生？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">反射力和反应力变慢</button>
+<button class="option-btn" data-answer="wrong">对于速度和距离的判断变差</button>
+<button class="option-btn" data-answer="wrong">警惕性变弱</button>
+<button class="option-btn" data-answer="correct">冷静，并可以集中精神</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+82.
+
+驾驶员吃了非处方药应该：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="correct">在开车前阅读药物上的标签</button>
+<button class="option-btn" data-answer="wrong">喝酒代替</button>
+<button class="option-btn" data-answer="wrong">继续开车</button>
+<button class="option-btn" data-answer="wrong">只在白天的时间驾驶</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+83.
+
+下列哪个是酒精造成的影响?
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">对车前灯光晕的恢复</button>
+<button class="option-btn" data-answer="wrong">反应时间</button>
+<button class="option-btn" data-answer="wrong">对距离的判断</button>
+<button class="option-btn" data-answer="correct">以上所有</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+84.
+
+血液酒精含量（BAC）是根据以下选项，除了：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">你的体重</button>
+<button class="option-btn" data-answer="wrong">喝了多少</button>
+<button class="option-btn" data-answer="wrong">距离喝酒间隔的时间</button>
+<button class="option-btn" data-answer="correct">你的身体状况</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+85.
+
+以下哪一个选项影响酒精的作用？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">胃中食物的多少</button>
+<button class="option-btn" data-answer="wrong">个人的体重</button>
+<button class="option-btn" data-answer="wrong">距离喝酒间隔的时间</button>
+<button class="option-btn" data-answer="correct">以上所有三项</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+86.
+
+酒后驾驶是：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">轻微的交通安全问题</button>
+<button class="option-btn" data-answer="correct">严重的交通安全问题</button>
+<button class="option-btn" data-answer="wrong">如果你只喝一点，是安全的</button>
+<button class="option-btn" data-answer="wrong">只有对喝酒的驾驶员是危险的</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+87.
+
+在酒精或是其他药物的作用下驾驶会造成什么后果？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">可能会坐牢</button>
+<button class="option-btn" data-answer="wrong">强制性罚款</button>
+<button class="option-btn" data-answer="wrong">驾照吊销</button>
+<button class="option-btn" data-answer="correct">以上所有</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+88.
+
+下列哪一句对BAC（血液酒精含量）的陈述是正确的？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="correct">“呼气测醉器”是对人体BAC的测试</button>
+<button class="option-btn" data-answer="wrong">酒精定罪需要BAC的化学药物测试</button>
+<button class="option-btn" data-answer="wrong">BAC指数会由于个人身体体能而下降</button>
+<button class="option-btn" data-answer="wrong">喝酒后，咖啡和冷水澡可以降低BAC</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+89.
+
+酒精对你的驾驶技术和判断做了什么？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">帮助了驾驶技术，损害了你的判断力</button>
+<button class="option-btn" data-answer="correct">损害了驾驶技术和判断力</button>
+<button class="option-btn" data-answer="wrong">对于驾驶技术和判断力都没有影响</button>
+<button class="option-btn" data-answer="wrong">对于判断力没有影响，但是损害了驾驶技术</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+90.
+
+如果你在社交场合喝酒，什么可以帮助你安全驾驶？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">驾驶前喝咖啡</button>
+<button class="option-btn" data-answer="correct">没有喝酒的朋友载回家</button>
+<button class="option-btn" data-answer="wrong">喝酒</button>
+<button class="option-btn" data-answer="wrong">驾驶前洗冷水澡</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+91.
+
+喝酒和吃处方药或是非处方药有什么影响？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">药物会降低酒精影响</button>
+<button class="option-btn" data-answer="wrong">酒精会帮助药物治疗感冒</button>
+<button class="option-btn" data-answer="correct">这个组合可以增加酒精的影响</button>
+<button class="option-btn" data-answer="wrong">没有影响，他们是不同的物质</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+92.
+
+一般来说，人体分解12盎司啤酒中的酒精大约：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="correct">一小时</button>
+<button class="option-btn" data-answer="wrong">一天</button>
+<button class="option-btn" data-answer="wrong">五分钟</button>
+<button class="option-btn" data-answer="wrong">五小时</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+93.
+
+下列哪一项是对的？人们在酒精作用下开车是：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">在纽约州，不是一个问题</button>
+<button class="option-btn" data-answer="correct">每一个驾驶员的问题，无论他们是否喝酒</button>
+<button class="option-btn" data-answer="wrong">只是警察执法的问题</button>
+<button class="option-btn" data-answer="wrong">只是那些喝酒的人的问题</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+94.
+
+除了酒精，哪一种药物会影响你的驾驶能力？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">过敏药</button>
+<button class="option-btn" data-answer="wrong">大麻</button>
+<button class="option-btn" data-answer="wrong">感冒药</button>
+<button class="option-btn" data-answer="correct">以上都有</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+95.
+
+在喝酒后喝咖啡：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">降低血液酒精含量</button>
+<button class="option-btn" data-answer="wrong">取消酒精作用</button>
+<button class="option-btn" data-answer="correct">对血液酒精含量没有影响</button>
+<button class="option-btn" data-answer="wrong">增加血液酒精含量</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+96.
+
+化学药物测试是用于测量：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">反应时间</button>
+<button class="option-btn" data-answer="correct">血液酒精含量</button>
+<button class="option-btn" data-answer="wrong">视觉</button>
+<button class="option-btn" data-answer="wrong">驾驶能力</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+97.
+
+降低血液酒精含量唯一有效的办法是：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">喝咖啡</button>
+<button class="option-btn" data-answer="wrong">运动</button>
+<button class="option-btn" data-answer="correct">让身体有时间分解酒精</button>
+<button class="option-btn" data-answer="wrong">洗冷水澡</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+98.
+
+如果轮胎爆胎，最正确的做法是：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">加速增加牵引力，然后向右边停靠</button>
+<button class="option-btn" data-answer="correct">扶好方向盘，并松开油门</button>
+<button class="option-btn" data-answer="wrong">踩刹车，然后换至空挡</button>
+<button class="option-btn" data-answer="wrong">换着空挡，然后踩刹车</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+99.
+
+在铁路口，什么车辆必须停下
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">客货两用车</button>
+<button class="option-btn" data-answer="correct">校车和载人巴士</button>
+<button class="option-btn" data-answer="wrong">摩托车</button>
+<button class="option-btn" data-answer="wrong">拖车牵引车辆</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+100.
+
+如果有交通车流挡住了你穿过铁轨，你只能什么时候通过
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">驶来的火车速度不够快，不足以构成危险</button>
+<button class="option-btn" data-answer="correct">你的车的另一边有足够的空间</button>
+<button class="option-btn" data-answer="wrong">你车子至少一半可以通过轨道</button>
+<button class="option-btn" data-answer="wrong">视野里没有火车</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+101.
+
+高速公路上有“高速公路入口车道”（快速车道），驾驶员可以
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">在驾驶高速公路速度前测试刹车</button>
+<button class="option-btn" data-answer="wrong">停在尾端直到车流开放</button>
+<button class="option-btn" data-answer="correct">在进入车流前达到适合的速度</button>
+<button class="option-btn" data-answer="wrong">测试车辆传感器</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+102.
+
+夜间驾驶危险时因为
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">一些交通标志在晚上看不清</button>
+<button class="option-btn" data-answer="wrong">在晚上有更多的车辆</button>
+<button class="option-btn" data-answer="correct">前方可见的距离减少</button>
+<button class="option-btn" data-answer="wrong">路灯会模糊我们的视线</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+103.
+
+当你准备离开高速公路时， 你应该打开转向指示灯：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">在到达出口闸道时</button>
+<button class="option-btn" data-answer="wrong">在出口匝道前50英尺</button>
+<button class="option-btn" data-answer="correct">在出口匝道100英尺</button>
+<button class="option-btn" data-answer="wrong">当你在出口车道看见后面的车辆时</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+104.
+
+你的车在湿滑的路面打滑。 你应该：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">快速踩刹车，并保持车轮打直</button>
+<button class="option-btn" data-answer="wrong">锁住刹车直到你可以完全停下</button>
+<button class="option-btn" data-answer="correct">往你想要前车轮走的方向打方向盘</button>
+<button class="option-btn" data-answer="wrong">向路边方向打方向盘离开湿的道路</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+105.
+
+如果你的刹车板突然陷下去，你应该
+</div>
+<div class="options">
+<button class="option-btn" data-answer="correct">尝试踏板给它压力</button>
+<button class="option-btn" data-answer="wrong">换到空挡并关掉引擎</button>
+<button class="option-btn" data-answer="wrong">尝试用脚趾从下把它挑上来</button>
+<button class="option-btn" data-answer="wrong">用力踩刹车直到车停下</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+106.
+
+下列哪一项陈述适用于所有驾驶中紧急情况?
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">渐渐慢下来</button>
+<button class="option-btn" data-answer="wrong">第一反应就是最好的反应</button>
+<button class="option-btn" data-answer="correct">在行动之前思考</button>
+<button class="option-btn" data-answer="wrong">立即踩刹车</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+107.
+
+如果靠近的火车距离足够近或是行驶足够快，你必须：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">慢下来并且小心谨慎</button>
+<button class="option-btn" data-answer="correct">在火车完全通过之前不可以穿过铁轨</button>
+<button class="option-btn" data-answer="wrong"">自己承担穿过铁轨的风险</button>
+<button class="option-btn" data-answer="wrong">找一条可替代的路线穿过轨道</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+108.
+
+如果你在高速公路上错过了出口，你应该：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">开到路沿上，然后返回出口</button>
+<button class="option-btn" data-answer="correct">驶向下一个出口，离开高速公路</button>
+<button class="option-btn" data-answer="wrong">在最近的紧急转弯区域U型掉头</button>
+<button class="option-btn" data-answer="wrong">在下一个服务区U型掉头</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+109.
+
+当要靠近在没有指示（如灯或是通过的大门）的铁路交叉口的时候，什么是最合适的行为？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">完全停下</button>
+<button class="option-btn" data-answer="correct">慢下来准备停下</button>
+<button class="option-btn" data-answer="wrong">什么都不用做，所有的铁路口都有指示</button>
+<button class="option-btn" data-answer="wrong">加速，快速穿过铁路</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+110.
+
+你在进入一条有着非常短的入口车道的高速公路。进入交通车流最安全的方式是：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">尽可能的使用匝道来达到巡航速度</button>
+<button class="option-btn" data-answer="wrong">使用高速公路左边车道来达到巡航速度</button>
+<button class="option-btn" data-answer="correct">等待车流见的大空隙然后立刻加速</button>
+<button class="option-btn" data-answer="wrong">渐渐达到巡航速度，让其他车辆看到你</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+111.
+
+当你右边车轮驶向公路边线的软地（soft shoulder），回到高速公路的最佳方式是？：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">踩住刹车，并轻轻的向左边打方向盘</button>
+<button class="option-btn" data-answer="correct">松开油门，轻踩刹车</button>
+<button class="option-btn" data-answer="wrong">将方向盘向左边打到底，再慢慢回向右</button>
+<button class="option-btn" data-answer="wrong">踩住刹车并完全停下来</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+112.
+
+为什么在高速公路上行驶和在普通路上行驶不一样？
+</div>
+<div class="options">
+<button class="option-btn" data-answer="correct">你必须思考更快并且更熟练驾驶车辆</button>
+<button class="option-btn" data-answer="wrong">在高速公路上卡车必须行驶更慢</button>
+<button class="option-btn" data-answer="wrong">更可能超过限速</button>
+<button class="option-btn" data-answer="wrong">更可能追尾</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+113.
+
+白天在浓雾中驾驶，你应该：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">关掉车头灯</button>
+<button class="option-btn" data-answer="wrong">打开泊车灯</button>
+<button class="option-btn" data-answer="correct">打开车头近光灯</button>
+<button class="option-btn" data-answer="wrong">打开车头远光灯</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+114.
+
+当你在夜间行驶时，最重要的是：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">一直使用你的远光灯</button>
+<button class="option-btn" data-answer="correct">在你车头灯的范围内行驶</button>
+<button class="option-btn" data-answer="wrong">准备好更快的刹车</button>
+<button class="option-btn" data-answer="wrong">在交叉路口注意车辆</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+115.
+
+当你试图在湿滑的路上停车，最好是：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">快速踩实刹车</button>
+<button class="option-btn" data-answer="correct">慢慢踩刹车，稳定缓冲</button>
+<button class="option-btn" data-answer="wrong">挂低速档，不用踩刹车</button>
+<button class="option-btn" data-answer="wrong">挂在空挡，不用踩刹车</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+116.
+
+刚刚离开高速公路，进入普通公路。你应该：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">检查胎压</button>
+<button class="option-btn" data-answer="correct">检查车速表并保持低于限速以下</button>
+<button class="option-btn" data-answer="wrong">在其他车辆后保持两倍的距离</button>
+<button class="option-btn" data-answer="wrong">渐渐变低限速</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+117.
+
+当你在夜晚驾驶，降低由于驶来车辆车头灯的光晕造成的问题：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="correct">看向你车道的右下方</button>
+<button class="option-btn" data-answer="wrong">用你车内灯来取得同等光亮</button>
+<button class="option-btn" data-answer="wrong">看向车轮的下沿的点</button>
+<button class="option-btn" data-answer="wrong">佩戴浅色镜片眼镜</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+118.
+
+你可以在铁路交叉口下降或上升的闸门周围或者下方行驶：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">当驶来的火车不够近</button>
+<button class="option-btn" data-answer="wrong">如果你的车辆可以不损坏闸门</button>
+<button class="option-btn" data-answer="wrong">如果你先仔细看两边方向</button>
+<button class="option-btn" data-answer="correct">无论什么情况下都不行</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+119.
+
+在过马路时，一位盲人有路权当他：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">穿着浅色衣服</button>
+<button class="option-btn" data-answer="correct">有导盲犬或是使用白色或是金属手杖</button>
+<button class="option-btn" data-answer="wrong">有其他人的帮助</button>
+<button class="option-btn" data-answer="wrong">带深色眼镜</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+120.
+
+机动车司机应该注意，入夜后所有自行车必须使用：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">有反光的手柄</button>
+<button class="option-btn" data-answer="correct">车头灯和红色尾灯</button>
+<button class="option-btn" data-answer="wrong">前后挡泥板的白色反射板</button>
+<button class="option-btn" data-answer="wrong">刹车灯</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+121.
+
+在一条没有人行道的路上，行人应该走在：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">车流最少的马路一侧</button>
+<button class="option-btn" data-answer="wrong">和车流移动方向相同的一侧</button>
+<button class="option-btn" data-answer="correct">迎面驶来的车流的一侧</button>
+<button class="option-btn" data-answer="wrong">车流最多的马路一侧</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+122.
+
+自行车骑手不同于机动车司机是他不需要
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">遵守相同的交通法律</button>
+<button class="option-btn" data-answer="wrong">所有转弯都做信号</button>
+<button class="option-btn" data-answer="wrong">上报造成严重受伤的事故</button>
+<button class="option-btn" data-answer="correct">为自行车投保</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+123.
+
+你想要倒出私人车道。你看见有小孩子在附近玩耍。在你移动车之前你应该：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">启动马达来警告孩子你要移动</button>
+<button class="option-btn" data-answer="wrong">按喇叭，孩子会听见</button>
+<button class="option-btn" data-answer="correct">走到车后确保道路通畅</button>
+<button class="option-btn" data-answer="wrong">告诉孩子离开私人车道</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+124.
+
+机动车司机应该知道自行车骑手在马路上行驶必须
+</div>
+<div class="options">
+<button class="option-btn" data-answer="correct">骑在马路右侧</button>
+<button class="option-btn" data-answer="wrong">骑在迎面来的车流的一侧</button>
+<button class="option-btn" data-answer="wrong">骑在马路任意一侧</button>
+<button class="option-btn" data-answer="wrong">骑在最少车流的一侧</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+125.
+
+“慢行车辆”的符号是：
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">红色正方形标志</button>
+<button class="option-btn" data-answer="wrong">绿色圆形标志</button>
+<button class="option-btn" data-answer="wrong">黄色菱形标志</button>
+<button class="option-btn" data-answer="correct">橘色三角形标志</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+<!-- Q2-Q130 (copy of second question) -->
+
+<div class="quiz-box">
+<div class="question">
+126.
+
+当机动车司机靠近自行车骑手应该
+</div>
+<div class="options">
+<button class="option-btn" data-answer="wrong">加速超过他</button>
+<button class="option-btn" data-answer="wrong">正常通过</button>
+<button class="option-btn" data-answer="wrong">转向进入反向车道</button>
+<button class="option-btn" data-answer="correct">非常的警觉</button>
+</div>
+<div class="result"></div>
+</div>
+
+</div>
+
+<script>
+document.querySelectorAll('.quiz-box').forEach(box=>{
+    const buttons=box.querySelectorAll('.option-btn');
+    const resultBox=box.querySelector('.result');
+
+    buttons.forEach(btn=>{
+        btn.addEventListener('click',()=>{
+            buttons.forEach(b=>b.classList.remove('correct','wrong'));
+
+            if(btn.dataset.answer==='correct'){
+                btn.classList.add('correct');
+                resultBox.className='result result-correct';
+                resultBox.innerText='回答正确✅';
+            }else{
+                btn.classList.add('wrong');
+                buttons.forEach(b=>{
+                    if(b.dataset.answer==='correct') b.classList.add('correct');
+                });
+                resultBox.className='result result-wrong';
+                resultBox.innerText='回答错误❌';
+            }
+            resultBox.style.display='block';
+        });
+    });
+});
+</script>
+
+</body>
+</html>
+
